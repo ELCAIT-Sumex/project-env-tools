@@ -1397,8 +1397,15 @@
         }
       },
       "8.0.514+1": {
+        "macos": {
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_mac_hotspot_8u514b01.tar.gz"
+        },
+        "windows": {
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.zip"
+        },
         "linux": {
-          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_linux_hotspot_8u514b01.tar.gz"
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_linux_hotspot_8u514b01.tar.gz",
+          "aarch64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz"
         }
       },
       "11.0.12+7": {
@@ -1737,10 +1744,15 @@
       },
       "11.0.33.1+1": {
         "macos": {
-          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_x64_mac_hotspot_11.0.33.1_1.tar.gz"
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_x64_mac_hotspot_11.0.33.1_1.tar.gz",
+          "aarch64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_mac_hotspot_11.0.33.1_1.tar.gz"
+        },
+        "windows": {
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_x64_windows_hotspot_11.0.33.1_1.zip"
         },
         "linux": {
-          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_x64_linux_hotspot_11.0.33.1_1.tar.gz"
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_x64_linux_hotspot_11.0.33.1_1.tar.gz",
+          "aarch64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz"
         }
       },
       "16.0.2+7": {
@@ -2076,7 +2088,8 @@
           "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_windows_hotspot_17.0.21.1_2.zip"
         },
         "linux": {
-          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz"
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz",
+          "aarch64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_aarch64_linux_hotspot_17.0.21.1_2.tar.gz"
         }
       },
       "18+36": {
@@ -2415,13 +2428,15 @@
       },
       "21.0.13.1+2": {
         "macos": {
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_mac_hotspot_21.0.13.1_2.tar.gz",
           "aarch64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13.1_2.tar.gz"
         },
         "windows": {
           "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_windows_hotspot_21.0.13.1_2.zip"
         },
         "linux": {
-          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz"
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz",
+          "aarch64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_linux_hotspot_21.0.13.1_2.tar.gz"
         }
       },
       "22+36": {
@@ -2728,7 +2743,8 @@
           "aarch64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_aarch64_mac_hotspot_27.0.1.1_4.tar.gz"
         },
         "linux": {
-          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_x64_linux_hotspot_27.0.1.1_4.tar.gz"
+          "amd64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_x64_linux_hotspot_27.0.1.1_4.tar.gz",
+          "aarch64": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_aarch64_linux_hotspot_27.0.1.1_4.tar.gz"
         }
       }
     }
@@ -3007,7 +3023,8 @@
     "9.8.2": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/gradle/gradle-distributions/releases/download/v9.8.2/gradle-9.8.2-bin.zip",
     "9.9.0": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/gradle/gradle-distributions/releases/download/v9.9.0/gradle-9.9.0-bin.zip",
     "9.9.1": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/gradle/gradle-distributions/releases/download/v9.9.1/gradle-9.9.1-bin.zip",
-    "9.9.2": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/gradle/gradle-distributions/releases/download/v9.9.2/gradle-9.9.2-bin.zip"
+    "9.9.2": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/gradle/gradle-distributions/releases/download/v9.9.2/gradle-9.9.2-bin.zip",
+    "9.9.3": "https://artifactory.svc.elca.ch/artifactory/r-generic-github-com/gradle/gradle-distributions/releases/download/v9.9.3/gradle-9.9.3-bin.zip"
   },
   "mavenVersions": {
     "3.0.4": "https://artifactory.svc.elca.ch/artifactory/r-generic-archive-apache-org/dist/maven/maven-3/3.0.4/binaries/apache-maven-3.0.4-bin.zip",
@@ -3057,7 +3074,8 @@
     "3.9.16": "https://artifactory.svc.elca.ch/artifactory/r-generic-downloads-apache-org/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.zip",
     "3.10.0-rc-1": "https://artifactory.svc.elca.ch/artifactory/r-generic-archive-apache-org/dist/maven/maven-3/3.10.0-rc-1/binaries/apache-maven-3.10.0-rc-1-bin.zip",
     "3.10.0": "https://artifactory.svc.elca.ch/artifactory/r-generic-archive-apache-org/dist/maven/maven-3/3.10.0/binaries/apache-maven-3.10.0-bin.zip",
-    "3.10.1": "https://artifactory.svc.elca.ch/artifactory/r-generic-downloads-apache-org/maven/maven-3/3.10.1/binaries/apache-maven-3.10.1-bin.zip",
+    "3.10.1": "https://artifactory.svc.elca.ch/artifactory/r-generic-archive-apache-org/dist/maven/maven-3/3.10.1/binaries/apache-maven-3.10.1-bin.zip",
+    "3.10.2": "https://artifactory.svc.elca.ch/artifactory/r-generic-downloads-apache-org/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
     "4.0.0-rc-1": "https://artifactory.svc.elca.ch/artifactory/r-generic-archive-apache-org/dist/maven/maven-4/4.0.0-rc-1/binaries/apache-maven-4.0.0-rc-1-bin.zip",
     "4.0.0-rc-2": "https://artifactory.svc.elca.ch/artifactory/r-generic-archive-apache-org/dist/maven/maven-4/4.0.0-rc-2/binaries/apache-maven-4.0.0-rc-2-bin.zip",
     "4.0.0-rc-3": "https://artifactory.svc.elca.ch/artifactory/r-generic-archive-apache-org/dist/maven/maven-4/4.0.0-rc-3/binaries/apache-maven-4.0.0-rc-3-bin.zip",
